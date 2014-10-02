@@ -661,6 +661,11 @@ struct ssl_session_st
  * version; see draft-ietf-tls-downgrade-scsv-00 for details. */
 #define SSL_MODE_SEND_FALLBACK_SCSV 0x00000080L
 
+/* Send TLS_FALLBACK_SCSV in the ClientHello.
+ * To be set by applications that reconnect with a downgraded protocol
+ * version; see draft-ietf-tls-downgrade-scsv-00 for details. */
+#define SSL_MODE_SEND_FALLBACK_SCSV 0x00000080L
+
 /* Note: SSL[_CTX]_set_{options,mode} use |= op on the previous value,
  * they cannot be used to clear bits. */
 
